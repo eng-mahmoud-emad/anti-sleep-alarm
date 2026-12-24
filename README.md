@@ -80,6 +80,10 @@ Software:
 
 - `README.md` - this overview.
 
+## Code
+
+**Pending.** The Python detection script and the Arduino sketch from the project are not in this repository yet. This README documents the system as it was built; the code will be added here once it is available.
+
 ## Results
 
 As reported from testing under different conditions, the system:
