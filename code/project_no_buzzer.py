@@ -146,14 +146,14 @@ while True:
                         pygame.mixer.music.play(-1)
                         alarm_on = True
 
-                elif elapsed >= 10.15:
+                elif elapsed >= 8:
                     send_command(b'S')
 
-                    # stop buzzer after 9 sec
+                    # stop buzzer after 8 sec
                     if alarm_on:
                         pygame.mixer.music.stop()
                         alarm_on = False
-                        print("🔕 Alarm stopped after 9 seconds.")
+                        print("🔕 Alarm stopped after 8 seconds.")
 
                     if not message_sent:
                         send_emergency_sms()
