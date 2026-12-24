@@ -1,0 +1,6 @@
+# Local environment file with credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
